@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Info</title>
+</head>
+
+<%- include("header") %>
+
+  <h1>Hello <%= userData.name %>!</h1>
+  <p>Age: <%= userData.age %></p>
+
+  <h2>Skills:</h2>
+  <ul>
+    <% userData.skills.forEach(function(skill) { %>
+      <li><%= skill %></li>
+    <% }); %>
+  </ul>
+<%- include("footer") %>

@@ -1,0 +1,61 @@
+[
+  {
+    "_id": "68d5176e802e9a496a3e6c85",
+    "name": "Galaxy S25",
+    "Category": "Samsung",
+    "price": 1200
+  },
+  {
+    "_id": "68d5189dab7c42c32201a388",
+    "name": "Galaxy S25",
+    "Category": "Samsung",
+    "price": 1200
+  },
+  {
+    "_id": "68d56172b33990e7d9687baa",
+    "name": "PUMA 10",
+    "Category": "PUMA"
+  },
+  {
+    "_id": "68d5619ae502c013bce18a60",
+    "name": "PUMA 10",
+    "Category": "PUMA"
+  },
+  {
+    "_id": "68d56451d648c2391594d2cd",
+    "name": "kkkk",
+    "Category": "nokia"
+  },
+  {
+    "_id": "68d56466d648c2391594d2ce",
+    "name": "kkkk",
+    "Category": "nokia"
+  },
+  {
+    "_id": "68d56476e78042346dbdd8e0",
+    "name": "kkkk",
+    "Category": "nokia"
+  },
+  {
+    "_id": "68d564b6e78042346dbdd8e1",
+    "name": "jjjj",
+    "Category": "jkkj"
+  },
+  {
+    "_id": "68d5f539ec651e43842fef85",
+    "name": "m88",
+    "__v": 0
+  },
+  {
+    "_id": "68d65a15e5b44e5b7e82c002",
+    "name": "m88",
+    "price": 100,
+    "__v": 0
+  },
+  {
+    "_id": "68d65a9314915c5340cca272",
+    "name": "m88jjjkkk",
+    "price": 5000,
+    "__v": 0
+  }
+]
